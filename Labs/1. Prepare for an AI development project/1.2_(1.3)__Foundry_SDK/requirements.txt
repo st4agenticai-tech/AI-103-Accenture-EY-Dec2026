@@ -1,0 +1,4 @@
+azure-ai-projects>=2.3.0,<3
+azure-identity>=1.17,<2
+openai>=2,<3
+python-dotenv>=1,<2
